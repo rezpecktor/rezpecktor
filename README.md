@@ -2,7 +2,7 @@
 # M. REZA PAHLEVI
 [Personal Portfolio](https://rezapahlevi.pages.dev) · [LinkedIn](https://www.linkedin.com/in/reza-pahlevi-dev) · [Email](mailto:m.reza.pahlevi.dev@gmail.com)
 
-**AI/ML Engineer · Software Developer**
+**Software Developer · AI/ML Engineer**
 
 I build solutions through machine learning and software development, with an interest in artificial intelligence, cloud computing, and automation.
 
